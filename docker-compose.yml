@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  # FastAPI Python Backend
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: dse-stock-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - DATABASE_URL=sqlite:///./dse_history.db
+    volumes:
+      - ./backend/dse_history.db:/app/dse_history.db
+    restart: unless-stopped
+
+networks:
+  default:
+    name: dse-analytics-network

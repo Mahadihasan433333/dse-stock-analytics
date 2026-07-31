@@ -1,0 +1,38 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Python Virtual Environments & Caches
+backend/venv/
+backend/env/
+backend/.venv/
+**/__pycache__/
+**/*.py[cod]
+
+# Database files
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+backend/dse_history.db
+
+# Flutter / Dart caches & builds
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/.pub-cache/
+frontend/.pub/
+frontend/build/
+**/android/.gradle/
+
+# Internal logs & temp files
+.project_baseline.json
+scratch/
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+.DS_Store

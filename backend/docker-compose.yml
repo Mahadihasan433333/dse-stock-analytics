@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  dse-backend:
+    build: .
+    container_name: dse-api-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - DATABASE_URL=sqlite:///./dse_history.db
+    volumes:
+      - ./dse_history.db:/app/dse_history.db
+    restart: unless-stopped
+
+networks:
+  default:
+    name: dse-network
